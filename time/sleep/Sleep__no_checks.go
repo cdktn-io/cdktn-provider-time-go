@@ -7,6 +7,10 @@ package sleep
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_Sleep) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_Sleep) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_Sleep) validateGetStringMapAttributeParameters(terraformAttri
 }
 
 func (s *jsiiProxy_Sleep) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_Sleep) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
